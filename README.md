@@ -12,10 +12,6 @@ Instead of scrolling through endless rows of thumbnails, you tell Vibe Match six
 
 ![Vibe Match Desktop Snapshot](docs/snapshots/desktop-1440.png)
 
-### Mobile (`390px`)
-
-![Vibe Match Mobile Snapshot](docs/snapshots/mobile-390.png)
-
 ---
 
 ## How It Works
