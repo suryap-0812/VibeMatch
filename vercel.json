@@ -1,0 +1,10 @@
+{
+  "buildCommand": null,
+  "outputDirectory": "src/main/resources/static",
+  "rewrites": [
+    {
+      "source": "/vibe",
+      "destination": "/api/vibe"
+    }
+  ]
+}

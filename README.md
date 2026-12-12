@@ -31,6 +31,8 @@ Instead of scrolling through endless rows of thumbnails, you tell Vibe Match six
 
 ```text
 coffee-barista/
+├── api/
+│   └── vibe.js                     # Vercel Serverless Function (Node.js)
 ├── docs/
 │   └── snapshots/
 │       ├── desktop-1440.png
@@ -51,6 +53,7 @@ coffee-barista/
 │           └── VibeControllerTest.java
 ├── .gitignore
 ├── pom.xml
+├── vercel.json
 └── README.md
 ```
 
@@ -73,6 +76,20 @@ $env:GOOGLE_API_KEY="your-gemini-api-key"
 ```
 
 Then open [http://localhost:8080](http://localhost:8080) in your browser.
+
+---
+
+## Deploying to Vercel
+
+This repository includes [vercel.json](vercel.json) and a zero-dependency Node.js serverless function at [api/vibe.js](api/vibe.js) so you can deploy directly to Vercel without a separate Java host:
+
+1. Import the repository in **Vercel**.
+2. Keep the default settings (`vercel.json` serves `src/main/resources/static` and rewrites `/vibe` to `/api/vibe`).
+3. In **Project Settings → Environment Variables**, add:
+   - **Name:** `GOOGLE_API_KEY`
+   - **Value:** your Google Gemini API key
+   - *(Optional)* **Name:** `GEMINI_MODEL` (defaults to `gemini-3.5-flash-lite`)
+4. Deploy!
 
 ---
 
